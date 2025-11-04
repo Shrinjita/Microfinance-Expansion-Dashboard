@@ -1,9 +1,5 @@
 # Microfinance Expansion Dashboard
 
-Interactive Power BI dashboard analyzing global microfinance expansion opportunities using World Bank datasets.
-
-## Problem Statement
-
 Microfinance institutions (MFIs) require **short-term, data-driven guidance** for expansion decisions rather than long-term macro forecasts.
 This dashboard provides actionable **risk-adjusted opportunity insights** across 200+ countries using standardized economic indicators.
 
